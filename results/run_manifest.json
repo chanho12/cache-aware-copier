@@ -1,0 +1,21 @@
+{
+  "target": "Copier-inspired User-space Microbenchmark",
+  "seed": 20261204,
+  "quick": false,
+  "started_utc": "2026-12-04T09:05:53.450730+00:00",
+  "binary_sha256": "2bdb1808c3c5d36f1b72abaa8daa1fd735a96e9051532ec4c0f5db7556ba0035",
+  "nt_backend": "aarch64_stnp_hint",
+  "cache_line_bytes": 128,
+  "finished_utc": "2026-12-04T09:06:30.678966+00:00",
+  "warmup_rounds": 5,
+  "cal_rounds": 11,
+  "screening_rounds": 11,
+  "evaluation_rounds": 30,
+  "n_evaluation": 25200,
+  "n_combination": 3240,
+  "screening_selection": [
+    "adaptive_copy",
+    "prefetch_4",
+    "non_temporal"
+  ]
+}

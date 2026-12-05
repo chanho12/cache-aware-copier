@@ -1,0 +1,21 @@
+# Limitations and threats to validity
+
+## Internal validity
+
+- **Dispatch and synchronization are part of the treatment.** The user-space baseline queues one outstanding request and uses a worker that can sleep between requests. Worker wakeup, cache sharing and client waiting are intertwined. The large 1 KiB ratio mainly reflects dispatch and completion latency. Copier's original mapped ring, polling modes and dedicated runtime resources may have different overheads.
+- **Timing granularity and scheduling.** The high-resolution wall clock still produces three resolution-limited zero-duration copies in the primary dataset. Those rows contribute end-to-end observations and omit copy-throughput values. Per-thread CPU clocks have separate granularity. Timed requests reuse one process, and their cache states can interact. Randomized rounds mitigate temporal bias. The run on AC power provides a single session of evidence, with no cross-session or thermal-lock replication.
+- **Access-order interaction.** Random segment order reorders both the producer and the consumer because concurrency uses a common known demand stream. This maintains bounded-window liveness, and the access-pattern comparison incorporates both order changes. Real request streams may discover segments dynamically, requiring explicit urgent promotion.
+- **Window implementation.** Very narrow caps can trigger two-sided condition-variable handoffs. The measured credit stall shows that this overhead dominates several cases. These results characterize the implemented cap on this runtime. Credit batching, less expensive wakeup and helping change the mechanism under test.
+- **Volatile reads and ready-only hints.** The consumption loop imposes one byte load per cache line and a controlled reuse count. Readiness limits software prefetch opportunities, and the synthetic schedule offers earlier access-order knowledge than many applications have.
+
+## Construct and statistical validity
+
+- **Working-set probe.** The application touches and later scans a separate 32 KiB, 2 MiB, or 20 MiB working set. The probe reflects cache state, memory bandwidth, core placement, frequency and the scan itself. It cannot attribute effects to L1, L2, LLC, memory traffic or cache-to-cache transfer individually.
+- **Hardware counters.** Linux perf is unavailable on macOS. The unprivileged powermetrics invocation requires superuser privileges, and xctrace is unavailable in the installed toolchain. Counter results are recorded as `N/A`. AArch64 `STNP` is an architectural hint, and instruction verification establishes only that the expected opcodes were emitted.
+- **Fixed-panel inference.** Bootstrap intervals resample randomized measurement rounds across the workloads as a fixed set. Workloads receive equal logarithmic weight. The intervals do not estimate variability across applications, CPUs, or sessions. Best-case cells and the count of positive cell intervals are exploratory and use no multiple-comparison correction.
+- **Policy coverage.** Calibration expands across the transition region and freezes its rule before screening. The finite training panel still yields a poor choice in several 4 MiB long-gap workloads and a zero reuse coefficient. The combination panel has only four workloads with an active prefetch path under adaptive selection. Its eight sync cells show a difference despite issuing zero hints, underscoring that the aggregate interval alone is insufficient.
+
+## External validity
+
+- **Platform.** The measured laptop has four P cores sharing 16 MiB L2 and six E cores sharing 4 MiB L2. Exact thread placement is unavailable through the public macOS interface, and the run uses default scheduling. The source contains Linux topology discovery and pthread affinity, and x86-64 SSE2 streaming kernels. Their performance and runtime behavior require validation on appropriate hardware. L3 or SoC system-cache topology was unavailable through the probed sysctls.
+- **Kernel scope.** Copier's cross-address-space operation, hardware dispatcher, DMA and AVX overlap, CSH queues, task promotion, cgroup isolation, fault handling and absorption affect the real pipeline. The single-client benchmark offers no evidence about fairness, isolation, energy, or application throughput. The reports distinguish measured user-space outcomes from proposed kernel hypotheses.

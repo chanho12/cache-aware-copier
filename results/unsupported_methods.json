@@ -1,0 +1,46 @@
+{
+  "non_temporal_copy": {
+    "status": "MEASURED",
+    "backend": "aarch64_stnp_hint",
+    "cache_bypass_guaranteed": false
+  },
+  "x86_streaming_store": {
+    "status": "UNSUPPORTED",
+    "reason": "Requires an x86-64 SSE2 backend"
+  },
+  "avx_streaming_store": {
+    "status": "UNSUPPORTED",
+    "reason": "This implementation uses SSE2 on x86-64 and STNP on AArch64"
+  },
+  "cache_affinity": {
+    "same_llc": {
+      "status": "UNSUPPORTED",
+      "reason": "macOS has no public exact CPU binding API"
+    },
+    "different_llc": {
+      "status": "UNSUPPORTED",
+      "reason": "macOS has no public exact CPU binding API"
+    },
+    "smt_siblings": {
+      "status": "UNSUPPORTED",
+      "reason": "macOS has no public exact CPU binding API"
+    }
+  },
+  "default_affinity": {
+    "status": "MEASURED"
+  },
+  "hardware_counters": {
+    "status": "N/A",
+    "reason": "No usable unprivileged PMU tool was found",
+    "powermetrics_probe": "powermetrics must be invoked as the superuser",
+    "xctrace_probe": "xcrun: error: unable to find utility \"xctrace\", not a developer tool or in PATH"
+  },
+  "linux_perf": {
+    "status": "UNSUPPORTED",
+    "reason": "Linux perf requires Linux"
+  },
+  "copier_kernel": {
+    "status": "UNSUPPORTED",
+    "reason": "The artifact requires a modified Linux kernel"
+  }
+}

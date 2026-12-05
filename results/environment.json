@@ -1,0 +1,73 @@
+{
+  "target": "Copier-inspired User-space Microbenchmark",
+  "collected_utc": "2026-12-04T09:03:07.465359+00:00",
+  "os": "macOS",
+  "os_release": "27.0.0",
+  "architecture": "arm64",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "optimization": "-O3 -g -std=c11",
+  "python": "3.9.6",
+  "os_version": "27.0.1",
+  "os_build": "26A434",
+  "model": "Mac16,13",
+  "cpu": "Apple M4",
+  "physical_cores": 10,
+  "logical_cores": 10,
+  "memory_bytes": 17179869184,
+  "memory_reported": "16 GB",
+  "cache_line_bytes": 128,
+  "cache": {
+    "source": "same-host read-only sysctl snapshot (outside restricted measurement sandbox)",
+    "direct_probe_note": "sysctl: sysctl fmt -1 1024 1: Operation not permitted",
+    "l1_data_bytes_default": 65536,
+    "l1_instruction_bytes_default": 131072,
+    "l2_bytes_default": 4194304,
+    "l3_bytes": null,
+    "l3_note": "No L3 or SoC system-cache topology exposed by queried sysctls",
+    "performance_levels": [
+      {
+        "name": "Performance",
+        "physicalcpu": 4,
+        "cpusperl2": 4,
+        "l1dcachesize": 131072,
+        "l1icachesize": 196608,
+        "l2cachesize": 16777216,
+        "cpusperl3": null,
+        "l3cachesize": null
+      },
+      {
+        "name": "Efficiency",
+        "physicalcpu": 6,
+        "cpusperl2": 6,
+        "l1dcachesize": 65536,
+        "l1icachesize": 131072,
+        "l2cachesize": 4194304,
+        "cpusperl3": null,
+        "l3cachesize": null
+      }
+    ]
+  },
+  "affinity": {
+    "status": "UNSUPPORTED",
+    "reason": "macOS has no public exact CPU binding API",
+    "pairs": {}
+  },
+  "simd": {
+    "sse": "UNSUPPORTED",
+    "sse2": "UNSUPPORTED",
+    "avx": "UNSUPPORTED",
+    "avx2": "UNSUPPORTED",
+    "neon": true
+  },
+  "perf": {
+    "status": "UNSUPPORTED",
+    "reason": "Linux perf requires Linux"
+  },
+  "power_source": "Now drawing from 'AC Power'",
+  "hardware_counters": {
+    "status": "N/A",
+    "reason": "No usable unprivileged PMU tool was found",
+    "powermetrics_probe": "powermetrics must be invoked as the superuser",
+    "xctrace_probe": "xcrun: error: unable to find utility \"xctrace\", not a developer tool or in PATH"
+  }
+}

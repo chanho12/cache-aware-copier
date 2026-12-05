@@ -1,0 +1,3 @@
+cc -Iinclude -D_POSIX_C_SOURCE=200809L -D_GNU_SOURCE -D_DARWIN_C_SOURCE -O3 -g -std=c11 -Wall -Wextra -Wpedantic -Werror -O1 -fsanitize=address,undefined -fno-sanitize-recover=all src/adaptive_copy.c src/baseline_async.c src/baseline_sync.c src/benchmark.c src/cache_affinity.c src/consumer_prefetch.c src/copy_window.c src/non_temporal.c src/utils.c -pthread -o build/copier_asan
+python3 tests/correctness.py build/copier_asan
+PASS: 948 correctness cases (full memcmp, guards, sampled checksum, window bounds)

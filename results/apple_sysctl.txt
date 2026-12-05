@@ -1,0 +1,22 @@
+hw.model: Mac16,13
+hw.memsize: 17179869184
+hw.physicalcpu: 10
+hw.logicalcpu: 10
+hw.cachelinesize: 128
+hw.l1dcachesize: 65536
+hw.l1icachesize: 131072
+hw.l2cachesize: 4194304
+hw.nperflevels: 2
+hw.perflevel0.name: Performance
+hw.perflevel0.physicalcpu: 4
+hw.perflevel0.cpusperl2: 4
+hw.perflevel0.l1dcachesize: 131072
+hw.perflevel0.l1icachesize: 196608
+hw.perflevel0.l2cachesize: 16777216
+hw.perflevel1.name: Efficiency
+hw.perflevel1.physicalcpu: 6
+hw.perflevel1.cpusperl2: 6
+hw.perflevel1.l1dcachesize: 65536
+hw.perflevel1.l1icachesize: 131072
+hw.perflevel1.l2cachesize: 4194304
+machdep.cpu.brand_string: Apple M4

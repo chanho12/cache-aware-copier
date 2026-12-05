@@ -1,0 +1,43 @@
+{
+  "bootstrap_draws": 2000,
+  "bootstrap_unit": "paired randomized round shared across all workloads in each phase",
+  "confidence": 0.95,
+  "latency_scope": "timed request with worker queue, independent computation and consumption",
+  "counter_status": "N/A",
+  "hot_probe_vs_e2e_spearman": {
+    "adaptive_copy": {
+      "spearman": 0.3717775812025512,
+      "configurations": 56
+    },
+    "all": {
+      "spearman": 0.45293868093886347,
+      "configurations": 784
+    },
+    "baseline": {
+      "spearman": 0.46826969859117984,
+      "configurations": 56
+    },
+    "control": {
+      "spearman": 0.07290157724548561,
+      "configurations": 56
+    },
+    "copy_window": {
+      "spearman": 0.3229193414891641,
+      "configurations": 336
+    },
+    "non_temporal": {
+      "spearman": 0.13268537856759774,
+      "configurations": 56
+    },
+    "prefetch": {
+      "spearman": 0.17746272164093854,
+      "configurations": 224
+    }
+  },
+  "hot_probe_is_a_cache_miss_counter": false,
+  "copy_gbps_omitted_at_unresolved_zero_copy_ns": 3,
+  "rows_per_phase": {
+    "combination": 108,
+    "evaluation": 840
+  }
+}

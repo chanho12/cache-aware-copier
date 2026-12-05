@@ -1,0 +1,20 @@
+_prefetch_segment: 0000000100002040	prfm	pldl1keep, [x8, x12]
+_prefetch_segment: 000000010000206c	prfm	pldl1keep, [x8, x10]
+_temporal_copy: 000000010000211c	stp	x22, x21, [sp, #-0x30]!
+_temporal_copy: 0000000100002120	stp	x20, x19, [sp, #0x10]
+_temporal_copy: 0000000100002124	stp	x29, x30, [sp, #0x20]
+_temporal_copy: 0000000100002174	stp	x10, x11, [x8]
+_temporal_copy: 0000000100002184	stp	x12, x13, [x10]
+_temporal_copy: 0000000100002194	stp	x12, x13, [x10]
+_temporal_copy: 00000001000021a4	stp	x10, x11, [x8]
+_temporal_copy: 00000001000021dc	stp	x11, x12, [x10]
+_temporal_copy: 0000000100002210	dmb	ishst
+_non_temporal_copy: 0000000100002224	stp	x22, x21, [sp, #-0x30]!
+_non_temporal_copy: 0000000100002228	stp	x20, x19, [sp, #0x10]
+_non_temporal_copy: 000000010000222c	stp	x29, x30, [sp, #0x20]
+_non_temporal_copy: 000000010000227c	stnp	x10, x11, [x8]
+_non_temporal_copy: 000000010000228c	stnp	x12, x13, [x10]
+_non_temporal_copy: 000000010000229c	stnp	x12, x13, [x10]
+_non_temporal_copy: 00000001000022ac	stnp	x10, x11, [x8]
+_non_temporal_copy: 00000001000022e4	stnp	x11, x12, [x10]
+_non_temporal_copy: 0000000100002318	dmb	ishst

@@ -1,0 +1,22 @@
+calibration: 28 workloads × 38 methods × 11 measured rounds
+  completed 5/11 rounds
+  completed 10/11 rounds
+  completed 11/11 rounds
+screening: 8 workloads × 15 methods × 11 measured rounds
+  completed 5/11 rounds
+  completed 10/11 rounds
+  completed 11/11 rounds
+evaluation: 56 workloads × 15 methods × 30 measured rounds
+  completed 5/30 rounds
+  completed 10/30 rounds
+  completed 15/30 rounds
+  completed 20/30 rounds
+  completed 25/30 rounds
+  completed 30/30 rounds
+combination: 12 workloads × 9 methods × 30 measured rounds
+  completed 5/30 rounds
+  completed 10/30 rounds
+  completed 15/30 rounds
+  completed 20/30 rounds
+  completed 25/30 rounds
+  completed 30/30 rounds

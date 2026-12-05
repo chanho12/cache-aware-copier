@@ -1,0 +1,58 @@
+{
+  "selection": "one highest geomean configuration per family, then top three families",
+  "selected": [
+    {
+      "name": "adaptive_copy",
+      "family": "adaptive_copy",
+      "mode": 2,
+      "kernel": 0,
+      "prefetch": 0,
+      "window": 0,
+      "app_cpu": -1,
+      "worker_cpu": -1,
+      "threshold": 16777216,
+      "gap_bonus": 64,
+      "reuse_penalty": 0
+    },
+    {
+      "name": "prefetch_4",
+      "family": "prefetch",
+      "mode": 1,
+      "kernel": 0,
+      "prefetch": 4,
+      "window": 0,
+      "app_cpu": -1,
+      "worker_cpu": -1,
+      "threshold": 0,
+      "gap_bonus": 0,
+      "reuse_penalty": 0
+    },
+    {
+      "name": "non_temporal",
+      "family": "non_temporal",
+      "mode": 1,
+      "kernel": 2,
+      "prefetch": 0,
+      "window": 0,
+      "app_cpu": -1,
+      "worker_cpu": -1,
+      "threshold": 0,
+      "gap_bonus": 0,
+      "reuse_penalty": 0
+    }
+  ],
+  "scores": {
+    "adaptive_copy": 2.0301934784048004,
+    "non_temporal": 0.9679713414488195,
+    "prefetch_1": 1.0205805636800411,
+    "prefetch_2": 1.0168527702127785,
+    "prefetch_4": 1.0678861752359368,
+    "prefetch_8": 1.0529804556208961,
+    "window_1": 0.10813042358057347,
+    "window_2": 0.17366129110975104,
+    "window_4": 0.3315754580611269,
+    "window_8": 0.5543592968107778,
+    "window_16": 0.7566200671886946,
+    "window_adaptive": 0.6858010887477555
+  }
+}
