@@ -6,8 +6,8 @@ The recorded Apple M4 run includes **28,440** primary timed requests, plus calib
 
 ## Reading order
 
-- [한국어 통합 결과 정리](reports/results_overview_ko.md) — 실험 전 과정, 조건별 성능, 결과 파일과 그래프 전체 색인
-- [Experiment report and Korean summary](reports/experiment_report.md)
+- Full results [English](reports/results_overview_en.md) · [한국어](reports/results_overview_ko.md)
+- [Short experimental report](reports/experiment_report.md)
 - [Methodology, original Copier analysis and related work](reports/methodology.md)
 - [Proposed integration](reports/paper_suggestion.md) and [limitations](reports/limitations.md)
 - [Method ranking](results/method_ranking.csv), [summary statistics](results/summary.csv), [raw evaluation and combination data](results/raw_results.csv)

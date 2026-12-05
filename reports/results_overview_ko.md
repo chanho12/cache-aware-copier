@@ -1,5 +1,7 @@
 # Cache-Aware Copier Benchmark 통합 결과
 
+[English report](results_overview_en.md)
+
 2026년 12월 4일 Apple M4에서 수행한 **Copier-inspired User-space Microbenchmark**의 한국어 정리다. 실험 설계와 정합성 검증부터 방법별 성능, 조합 실험, 실제 Copier에 적용할 연구 가설까지 다룬다.
 
 [독립 평가](#5-독립-평가-결과) · [조합 실험](#6-조합-실험-결과) · [적용 제안](#7-적용-제안과-해석-범위) · [그래프](#8-그래프-9종) · [워크로드별 결과](#부록-평가조합-워크로드별-최저-중앙값)
